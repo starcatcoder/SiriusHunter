@@ -1,0 +1,5 @@
+.env
+venv/
+__pycache__/
+vagas_encontradas.txt
+*.log
